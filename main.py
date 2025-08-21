@@ -1,1 +1,1 @@
-print("Hola este es mi primer programa en Python")
+#Configuracion de la app 
